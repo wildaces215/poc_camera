@@ -1,0 +1,9 @@
+# Build artifacts
+/target
+
+# macOS
+.DS_Store
+
+# Recordings (should never be committed)
+*.mp4
+*.mov
